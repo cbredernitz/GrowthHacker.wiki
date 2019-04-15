@@ -22,7 +22,4 @@
 <p> Here, we tried to predict the natural log of the sum of all transactions per user in the test set. </p>
 <p> For every user in the test set, the target is:
 
-> $$y_user_i = \sum_{i=1}^{n}totalTransactionRevenue_user_i$$
-
-
-> $$\sum_{n=1}^{\infty} 2^{-n} = 1$$ </p>
+> ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn.gif)
