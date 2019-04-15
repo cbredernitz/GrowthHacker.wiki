@@ -18,7 +18,7 @@
 * hits - This row and nested fields are populated for any and all types of hits. Provides a record of all page visits.
 * customDimensions - This section contains any user-level or session-level custom dimensions that are set for a session. This is a repeated field and has an entry for each dimension that is set. </p>
 
-<h2> Outcome Variable or Label </h2>
+<h2> Outcome Variable or Target </h2>
 <p> Here, we tried to predict the natural log of the sum of all transactions per user in the test set. </p>
 <p> For every user in the test set, the target is:
 
