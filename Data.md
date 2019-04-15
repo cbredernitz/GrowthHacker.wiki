@@ -25,5 +25,5 @@
 > ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn.gif)
 
 > ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn2.gif)
-
-[Home] (https://github.com/cbredernitz/GrowthHacker/wiki/GrowthHackers---Home)
+</p>
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki/GrowthHackers---Home)
