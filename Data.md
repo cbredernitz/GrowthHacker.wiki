@@ -1,5 +1,5 @@
 <h1> Data </h1>
-<p>We accessed a Kaggle competition [Google Analytics Customer Revenue Prediction](https://www.kaggle.com/c/ga-customer-revenue-prediction/) database which was set up to train machine learning models for predicting all customers' revenue in the future. The data was collected from </p>
+<p>We accessed a Kaggle competition [Google Analytics Customer Revenue Prediction] (https://www.kaggle.com/c/ga-customer-revenue-prediction) database which was set up to train machine learning models for predicting all customers' revenue in the future. The data was collected from </p>
 
 <h2> Data Fields</h2>
 <p>
