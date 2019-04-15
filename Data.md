@@ -23,3 +23,5 @@
 <p> For every user in the test set, the target is:
 
 > ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn.gif)
+
+> ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn2.gif)
