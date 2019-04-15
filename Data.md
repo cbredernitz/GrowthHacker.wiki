@@ -1,5 +1,5 @@
 <h1> Data </h1>
-<p>We accessed a Kaggle competition [Google Analytics Customer Revenue Prediction] (https://www.kaggle.com/c/ga-customer-revenue-prediction) database which was set up to train machine learning models for predicting all customers' revenue in the future. The data was collected from </p>
+<p>We accessed a Kaggle competition [Google Analytics Customer Revenue Prediction] (https://www.kaggle.com/c/ga-customer-revenue-prediction) database which was set up to train machine learning models for predicting all customers' revenue in the future. The data was collected from August 1st, 2016 to October 15th, 2018 which was further divided into the training set and test set. The training set consisted of each customer's visit from August 1st, 2016 until April 30th, 2018 and the test set consisted of those customers' visits from May 1st, 2018 to October 15th, 2018. The data was available in the raw form in a csv file format with the following data fields, which further needed cleaning and preprocessing. </p>
 
 <h2> Data Fields</h2>
 <p>
