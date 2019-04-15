@@ -20,7 +20,7 @@
 
 <h2> Outcome Variable or Target </h2>
 <p> Here, we tried to predict the natural log of the sum of all transactions per user in the test set. </p>
-<p> For every user in the test set, the target is:
+<p> For every user in the test set, the target was calculated as:
 
 > ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn.gif)
 
