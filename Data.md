@@ -22,9 +22,9 @@
 <p> Here, we tried to predict the natural log of the sum of all transactions per user in the test set. </p>
 <p> For every user in the test set, the target was calculated as:
 
-> ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn.gif)
+> ![](../img/CodeCogsEqn.gif)
 
-> ![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn2.gif)
+> ![](../img/CodeCogsEqn2.gif)
 </p>
 
 [Home](https://github.com/cbredernitz/GrowthHacker/wiki)
