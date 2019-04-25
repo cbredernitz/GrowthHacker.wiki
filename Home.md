@@ -4,6 +4,6 @@ Welcome to the GrowthHackers wiki! To navigate to different sections of the repo
 3. [Data](https://github.com/cbredernitz/GrowthHacker/wiki/Data)
 4. [Methodology](https://github.com/cbredernitz/GrowthHacker/wiki/Methodology)
 5. [Challenges](https://github.com/cbredernitz/GrowthHacker/wiki/Challenges)
-6. [Decisions]
+6. [Decisions](https://github.com/cbredernitz/GrowthHacker/wiki/Decisions)
 7. [Results]
 8. [Recommendations]
