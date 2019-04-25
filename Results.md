@@ -10,4 +10,5 @@
 | GBRT (Numerical)            | 0.492          | 0.535           |
 
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[Next](https://github.com/cbredernitz/GrowthHacker/wiki/Error-Analysis)
