@@ -4,4 +4,5 @@
 
 * In order to drastically improve our predicted scores we capped the outliers to 3*std-dev from distribution of total revenue from customers. This was due to the fact our dataset only contained 1% of actual transactions. With this in mind, we needed to cap the predictions to make sure that the `whale` customer behavior was not pulling the predictions in an abnormal manner.
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[Next](https://github.com/cbredernitz/GrowthHacker/wiki/Results)
