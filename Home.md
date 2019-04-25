@@ -6,4 +6,5 @@ Welcome to the GrowthHackers wiki! To navigate to different sections of the repo
 5. [Challenges](https://github.com/cbredernitz/GrowthHacker/wiki/Challenges)
 6. [Decisions](https://github.com/cbredernitz/GrowthHacker/wiki/Decisions)
 7. [Results](https://github.com/cbredernitz/GrowthHacker/wiki/Results)
-8. [Recommendations]
+8. [Error Analysis](https://github.com/cbredernitz/GrowthHacker/wiki/Error-Analysis)
+9. [Recommendations](https://github.com/cbredernitz/GrowthHacker/wiki/Recommendations)
