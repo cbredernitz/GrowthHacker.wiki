@@ -50,7 +50,8 @@ Root Mean Squared Error was calculated for each predicted transaction using the 
 
 We compared different models on the metric RMSE. We calculated in-sample RMSE and out-sample RMSE for each model to understand which models were overfitting. 
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[Next](https://github.com/cbredernitz/GrowthHacker/wiki/Challenges)
 
 
 
