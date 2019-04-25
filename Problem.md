@@ -2,5 +2,5 @@ Marketers, in the corporate world, rely on data-driven decisions to create strat
 
 Marketers use business intelligence for various decisions from analyzing click-through rates to bounce rates on every page to understand customer's needs. However, analytics coupled with predictive analytics could reveal insights about different customers and help identify target customers for the next promotional campaigns. We, the GrowthHackers, wish to explore the answers to questions that marketers have at the Google Merchandise Store where Google Devices and Accessories are sold. With the transaction data of their online store for the past 2 years, we are interested in analyzing the behavioral trends of their customers with the aim of eventually answering who will be the future biggest customers by predicting their customers' future revenues. 
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)(14 x &nbsp;)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki) 14x&nbsp;
 [Next](https://github.com/cbredernitz/GrowthHacker/wiki/Background-Research)
