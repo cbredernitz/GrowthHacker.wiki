@@ -14,6 +14,8 @@ One of the columns we wanted to explore further was `Hits`. This contained infor
 
 In the beginning, we had a severe overfitting issue. This was due to the data being heavily skewed to non-transactions and using a Decision Tree Model. Once we moved to a more complex model (Gradient Boosted Tree Regression), we had less overfitting to account for.
 
-##Model and parameter selection
+## Model and parameter selection
 
 Selecting the type of model we wanted to use was difficult at first. We tried a number of different approaches through the project including Linear Regression (Baseline), Decision tree regression, Gradient Boosted Tree Regression, and Random Forrest Regression. We ended up performing a Grid Search for parameter tuning on the best model which was Gradient Boosted Tree Regression as our final model.
+
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
