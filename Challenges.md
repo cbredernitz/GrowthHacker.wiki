@@ -18,4 +18,5 @@ In the beginning, we had a severe overfitting issue. This was due to the data be
 
 Selecting the type of model we wanted to use was difficult at first. We tried a number of different approaches through the project including Linear Regression (Baseline), Decision tree regression, Gradient Boosted Tree Regression, and Random Forrest Regression. We ended up performing a Grid Search for parameter tuning on the best model which was Gradient Boosted Tree Regression as our final model.
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki)&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[Next](https://github.com/cbredernitz/GrowthHacker/wiki/Decisions)
