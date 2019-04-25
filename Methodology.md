@@ -45,8 +45,10 @@ Gradient Boosting Regression Trees was a black box for us and interpretation was
 <h2> Results </h2>
 Root Mean Squared Error was calculated for each predicted transaction using the equation:
 
-![RMSE](../img/CodeCogsEqn\ (1).gif)
+![](https://github.com/cbredernitz/GrowthHacker/blob/master/img/CodeCogsEqn%20(1).gif)
 We compared different models on the metric RMSE. We calculated in-sample RMSE and out-sample RMSE for each model to understand which models were overfitting. 
+
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
 
 
 
