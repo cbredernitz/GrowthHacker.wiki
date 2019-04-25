@@ -25,4 +25,5 @@ Most accurate results appear to be using a VPN. There are a high number of trans
 | Traffic Source               | Direct Links       | Direct Links                      | Google                |
 | Hours of Purchase            | All over the place | Midnight - 1 AM                   | Midnight - 4 AM       |
 
-[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+[Next](https://github.com/cbredernitz/GrowthHacker/wiki/Recommendations)
