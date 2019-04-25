@@ -24,3 +24,5 @@ Most accurate results appear to be using a VPN. There are a high number of trans
 | Time spent on site (seconds) | 0-1000             | 0                                 | 1100-3000             |
 | Traffic Source               | Direct Links       | Direct Links                      | Google                |
 | Hours of Purchase            | All over the place | Midnight - 1 AM                   | Midnight - 4 AM       |
+
+[Home](https://github.com/cbredernitz/GrowthHacker/wiki)
